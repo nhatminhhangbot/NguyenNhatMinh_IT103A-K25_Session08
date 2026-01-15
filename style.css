@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9; 
+    color: #1f2937;
+    position: relative;
+}
+
+.header {
+    background-color: #0ea5e9;
+    color: white;
+    text-align: center;
+    padding: 24px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.header p {
+    margin-top: 8px;
+    font-size: 15px;
+}
+
+.menu {
+    background-color: rgb(224, 242, 254);
+    text-align: center;
+    padding: 16px;
+    margin: 16px;
+    border-radius: 10px;
+}
+
+.menu a {
+    padding: 14px;
+    text-decoration: none;
+    color: #0369a1;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: white;
+    background-color: #0284c7;
+    border-radius: 8px;
+}
+
+.introduction {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 16px;
+    border-radius: 16px;
+}
+
+.introduction h2 {
+    color: rgb(31, 41, 55);
+    margin-bottom: 10px;
+}
+
+.commit {
+    padding: 20px;
+}
+
+.commit p {
+    background-color: rgb(236, 254, 255);
+    padding: 12px;
+    border-radius: 12px;
+}
+
+.footer {
+    background-color: rgb(15, 23, 42);
+    color: white;
+    text-align: center;
+    padding: 38px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
